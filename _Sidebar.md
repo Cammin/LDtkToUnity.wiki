@@ -15,10 +15,10 @@
       - [Tilemap Grid Prefab]()
  - [Entity Field Injection]()
 
-API
+[API]()
+ - [LDtk Data Properties]()
  - [`LDtkField` Attribute]()
  - [`ILDtkFieldInjectedEvent` Interface]()
  - [`ILDtkSettableSortingOrder` Interface]()
  - [`ILDtkSettableOpacity` Interface]()
  - [`LDtkLevelBuilder.OnLevelBuilt` Event]()
- - [LDtk Data Properties]()
