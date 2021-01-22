@@ -1,5 +1,7 @@
-[Install]()  
-[Update]()  
+[Installation]()  
+- [Install]()  
+- [Update]()  
+
 [Documentation]()
  - [Premise]()
  - [Level Builder Controller]()
