@@ -3,4 +3,4 @@ This guide will show you how to [Install](https://github.com/Cammin/LDtkUnity/bl
 
 **Note:** 
 - *Minimum* Unity version 2019.2.
-- This package uses [*Newtonsoft.Json for Unity*](https://github.com/jilleJr/Newtonsoft.Json-for-Unity) as the tool to deserialize an LDtk json project. IT is automatically installed if installing through OpenUPM.
+- This package uses [*Newtonsoft.Json for Unity*](https://github.com/jilleJr/Newtonsoft.Json-for-Unity) as the tool to deserialize an LDtk json project. It is automatically installed if installing through OpenUPM.
