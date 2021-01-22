@@ -1,6 +1,7 @@
 [Installation]()  
 - [Install]()  
 - [Update]()  
+- [Sample]() 
 
 [Documentation]()
  - [Premise]()
