@@ -1,4 +1,4 @@
-[WIKI UNDER CONTRUCTION]
+[WIKI UNDER CONSTRUCTION]
 
 Welcome to the LDtkUnity wiki!
 
