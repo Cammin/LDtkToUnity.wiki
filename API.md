@@ -2,9 +2,9 @@ All of the data of an LDtk Project is deserialized from `JSON` format into many 
 
 The fields in the data and definitions are based on the LDtk Json Schema converted to C#.
 
-Utilize `LDtkLevelBuilder.OnLevelBuilt` static event to get the built level's data, which allows access to all of the other data associated.
+Utilize [[LDtkLevelBuilder.OnLevelBuilt]] static event to get the built level's data, which allows access to all of the other data associated.
 
-[[LDtkDataLevel]]
+[[Level]]
 [[LDtkDataProject]]
 [[LDtkDataLayer]]
 [[LDtkDataTile]]
