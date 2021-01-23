@@ -8,7 +8,7 @@
  - [[Level Builder Controller]]
    - [[The Project]]
    - [[Level Identifier Asset]]
-   - [[Project Assets]]
+   - [[Project Asset]]
       - [[IntGridValue Asset]]
       - [[Entity Asset]]
       - [[Tileset Asset]]
