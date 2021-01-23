@@ -1,1 +1,1 @@
-footer test
+[[Home|Home]] - [[Install & Update|Install-&-Update]] - [[Install & Update|Install-&-Update]] - [[Documentation|Documentation]] [[API|API]]
