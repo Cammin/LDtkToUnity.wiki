@@ -1,5 +1,3 @@
-# Entity Field Injection
-
 Entity Instances can have fields in the LDtk editor.  
 ![LDtk Editor Entity Fields](https://github.com/Cammin/LDtkUnity/blob/master/DocImages~/LDtkEditorMobFields.png)  
 

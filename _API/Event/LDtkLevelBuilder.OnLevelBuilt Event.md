@@ -1,2 +1,1 @@
-### `LDtkLevelBuilder.OnLevelBuilt` Event
 A static event that fires after a level is finished building and all entities are injected their fields. Provides `LDtkDataLevel` as an argument, which can be used to access further data like layers.  

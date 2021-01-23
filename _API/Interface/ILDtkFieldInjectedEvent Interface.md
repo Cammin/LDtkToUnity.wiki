@@ -1,4 +1,3 @@
-### `ILDtkFieldInjectedEvent` Interface
 An interface that contracts a function to fire after an entity's fields is finished injection. 
 Use this for immediately reacting to the values being provided to an instantiated entity.
 ``` 

@@ -1,4 +1,3 @@
-# Premise
 A level gets built by supplying two things: The project data, and the level identifier to build. Entire levels are built during runtime, so it's expected to be used in a relatively empty scene.
 
 This tool is used for simple LDtk project deserialization for the entire project and all of it's lower data structures.  
