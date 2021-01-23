@@ -1,24 +1,24 @@
-[Installation]()  
-- [Install]()  
-- [Update]()  
-- [Sample]() 
+[[Install And Update]]  
+- [[Install]]
+- [[Update]]  
+- [[Sample]] 
 
-[Documentation]()
- - [Premise]()
- - [Level Builder Controller]()
-   - [The Project]()
-   - [Level Identifier Asset]()
-   - [Project Assets]()
-      - [IntGridValue Asset]()
-      - [Entity Asset]()
-      - [Tileset Asset]()
-      - [Tilemap Grid Prefab]()
- - [Entity Field Injection]()
+[[Documentation]]
+ - [Premise]]
+ - [[Level Builder Controller]]
+   - [[The Project]]
+   - [[Level Identifier Asset]]
+   - [[Project Assets]]
+      - [[IntGridValue Asset]]
+      - [[Entity Asset]]
+      - [[Tileset Asset]]
+      - [[Tilemap Grid Prefab]]
+ - [[Entity Field Injection]]
 
-[API]()
- - [LDtk Data Properties]()
- - [`LDtkField` Attribute]()
- - [`ILDtkFieldInjectedEvent` Interface]()
- - [`ILDtkSettableSortingOrder` Interface]()
- - [`ILDtkSettableOpacity` Interface]()
- - [`LDtkLevelBuilder.OnLevelBuilt` Event]()
+[[API]]
+ - [[LDtk Data Properties]]
+ - [[LDtkField Attribute]]
+ - [[ILDtkFieldInjectedEvent Interface]]
+ - [[ILDtkSettableSortingOrder Interface]]
+ - [[ILDtkSettableOpacity Interface]]
+ - [[LDtkLevelBuilder.OnLevelBuilt Event]]
