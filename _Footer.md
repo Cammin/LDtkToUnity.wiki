@@ -1,1 +1,1 @@
-[[Home]] ~ [[Install & Update|Install And Update]] ~ [[Documentation|Documentation]] ~ [[API|API]]
+[[Home]] ~ [[Install And Update]] ~ [[Documentation]] ~ [[API]]
