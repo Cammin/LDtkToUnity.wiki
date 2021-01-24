@@ -1,4 +1,3 @@
-# Update
 It's as easy as pressing the update button in the Unity Package Manager.
 ![LDtkUnityPackageManagerUpdate](https://github.com/Cammin/LDtkUnity/blob/master/DocImages~/LDtkUnityPackageManagerUpdate.png)
 
