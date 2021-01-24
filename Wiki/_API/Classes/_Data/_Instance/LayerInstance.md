@@ -1,5 +1,5 @@
-| `LDtkDataLayer` Properties | Return Type            | Summary 
-|----------------------------|------------------------|-|
+| Properties | Return Type | Description |
+|---|---|---|
 | `Definition`               | `LDtkDefinitionLayer`  | Reference to the Layer definition.
 | `TilesetDefinition`        | `LDtkDefinitionTileset`| Reference to the Tileset definition, if exists.
 | `LevelReference`           | `LDtkDataLevel`        | Reference to the level containing this layer instance.

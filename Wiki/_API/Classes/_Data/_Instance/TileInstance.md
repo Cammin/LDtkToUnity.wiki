@@ -1,5 +1,5 @@
-| `LDtkDataTile` Properties | Return Type  | Summary 
-|-------------------------- |--------------|-|
+| Properties | Return Type | Description |
+|---|---|---|
 | `FlipX`                   | `bool`       | Returns if the tile is flipped horizontally.
 | `FlipY`                   | `bool`       | Returns if the tile is flipped vertically.
 | `LayerPixelPosition`      | `Vector2Int` | Pixel coordinates of the tile in the layer.
