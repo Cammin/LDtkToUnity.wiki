@@ -4,8 +4,8 @@
 
 - [[Premise]]
 - [[Level Builder Controller]]
-    - [[The Project]]
-    - [[Level Identifier Asset]]
+    - [[LDtk Project File]]
+    - [[LDtk Level File]]
     - [[Project Asset]]
         - [[IntGridValue Asset]]
         - [[Entity Asset]]

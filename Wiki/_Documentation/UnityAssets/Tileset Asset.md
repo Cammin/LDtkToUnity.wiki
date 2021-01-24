@@ -10,5 +10,5 @@ Create from the Asset Menu:
 **Ensure the asset's name matches with the corresponding tileset's identifier from the LDtk editor.**   
 ![LDtk Tileset](https://github.com/Cammin/LDtkUnity/blob/master/DocImages~/LDtkEditorTilesets.png)
 
-**Important:** Any tileset sprite you use must have `Read/Write Enabled` on to work correctly.  
+**Any tileset sprite you use must have `Read/Write Enabled` on to work correctly.  
 ![Read Write Enabled](https://github.com/Cammin/LDtkUnity/blob/master/DocImages~/UnityReadWriteEnabled.png)  
