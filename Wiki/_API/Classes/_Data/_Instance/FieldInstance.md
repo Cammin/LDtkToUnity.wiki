@@ -1,3 +1,3 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition`               | `LDtkDefinitionField` | Reference of the Field definition.
+| `Definition` | [[FieldDefinition]] | Reference of this instance's definition

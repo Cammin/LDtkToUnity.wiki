@@ -1,4 +1,4 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition`                    | `LDtkDefinitionTileset` | Reference to the Tileset definition being used by this entity tile.
-| `SourceRect`                    | `Rect`                  | The rectangle that refers to the tile in the tileset image.
+| `Definition` | [[TilesetDefinition]] | Reference of this instance's definition
+| `UnitySourceRect` | [Rect](https://docs.unity3d.com/ScriptReference/Rect.html) | Rect of the entity instance's `srcRect`

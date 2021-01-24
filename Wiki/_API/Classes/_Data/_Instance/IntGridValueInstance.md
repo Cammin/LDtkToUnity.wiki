@@ -1,3 +1,3 @@
-| Properties | Return Type | Description |
+| Public Methods | Return Type | Description |
 |---|---|---|
-| `Definition`               | `LDtkDefinitionField` | Reference of the Field definition.
+| `UnityCellCoord` | [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html) | Returns the grid-based coordinate of this int grid value.

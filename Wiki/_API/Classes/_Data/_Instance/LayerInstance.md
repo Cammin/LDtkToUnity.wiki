@@ -1,13 +1,13 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition`               | `LDtkDefinitionLayer`  | Reference to the Layer definition.
-| `TilesetDefinition`        | `LDtkDefinitionTileset`| Reference to the Tileset definition, if exists.
-| `LevelReference`           | `LDtkDataLevel`        | Reference to the level containing this layer instance.
-| `IsIntGridLayer`           | `bool`                 | Returns true if the layer is an IntGrid Layer.
-| `IsAutoTilesLayer`         | `bool`                 | Returns true if the layer is an AutoTiles Layer.
-| `IsGridTilesLayer`         | `bool`                 | Returns true if the layer is a GridTiles Layer.
-| `IsEntityInstancesLayer`   | `bool`                 | Returns true if the layer is an EntityInstance Layer.
-| `CellSize`                 | `Vector2Int`           | Returns the world-space size of the layer.
-| `PxTotalOffset`            | `Vector2Int`           | Returns the total layer pixel offset, including both instance and definition offsets.
-| `PxOffset`                 | `Vector2Int`           | Returns the offset in pixels to render this layer.
+| `Definition`               | [[LayerDefinition]]]  | Reference of this instance's definition
+| `TilesetDefinition`        | [[TilesetDefinition]] | Reference of this instance's Tileset definition, if exists.
+| `LevelReference`           | [[Level]]        | Reference to the level containing this layer instance.
+| `IsIntGridLayer`           | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer instance is an IntGrid layer.
+| `IsAutoTilesLayer`         | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer instance is an AutoTiles layer.
+| `IsGridTilesLayer`         | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer instance is an GridTiles layer.
+| `IsEntityInstancesLayer`   | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer instance is an EntityInstances layer.
+| `CellSize`                 | [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html) | Returns the world-space size of the layer.
+| `PxTotalOffset`            | [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html) | Returns the total layer pixel offset, including both instance and definition offsets.
+| `PxOffset`                 | [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html) | Returns the offset in pixels to render this layer.
 | `LayerUnitBounds`          | `Bounds`               | Returns the world-space bounds of the layer.

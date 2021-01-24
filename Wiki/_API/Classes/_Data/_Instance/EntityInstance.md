@@ -1,3 +1,4 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition`                | `LDtkDefinitionEntity` | Reference of the Entity definition.
+| `Definition` | [[EntityDefinition]] | Reference of this instance's definition
+| `UnityPx` | [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html) | Vector2Int of the entity's `px`
