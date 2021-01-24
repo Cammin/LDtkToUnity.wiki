@@ -1,4 +1,4 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition` | [[TilesetDefinition]] | Reference of this instance's definition
+| `TilesetDefinition` | [[TilesetDefinition]] | Reference of this instance's definition
 | `UnitySourceRect` | [Rect](https://docs.unity3d.com/ScriptReference/Rect.html) | Rect of the entity instance's `srcRect`
