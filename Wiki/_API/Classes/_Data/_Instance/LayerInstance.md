@@ -1,6 +1,6 @@
 | Properties | Return Type | Description |
 |---|---|---|
-| `Definition` | [[LayerDefinition]]]  | Reference of this instance's definition
+| `Definition` | [[LayerDefinition]]  | Reference of this instance's definition
 | `TilesetDefinition` | [[TilesetDefinition]] | Reference of this instance's Tileset definition, if exists
 | `LevelReference` | [[Level]] | Reference to the level containing this layer instance
 | `IsIntGridLayer` | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer instance is an IntGrid layer
