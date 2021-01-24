@@ -4,10 +4,10 @@ The fields in the data and definitions are based on the LDtk Json Schema convert
 
 Utilize [[LDtkLevelBuilder.OnLevelBuilt]] static event to get the built level's data, which allows access to all of the other data associated.
 
-[[Level]]
-[[LDtkDataProject]]
-[[LDtkDataLayer]]
-[[LDtkDataTile]]
+[[Level]]  
+[[LDtkDataProject]]  
+[[LDtkDataLayer]]  
+[[LDtkDataTile]]  
 [[LDtkDataEntity]]
 [[LDtkDataEntityTile]]
 [[LDtkDataField]]
