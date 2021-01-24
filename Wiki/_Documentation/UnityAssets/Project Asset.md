@@ -1,8 +1,8 @@
 The Project Asset is the main asset for containing all the elements of a level. 
-- [IntGridValue Assets](https://github.com/Cammin/LDtkUnity/blob/master/DOCUMENTATION.md#intgridvalue-asset)
-- [Entity Assets](https://github.com/Cammin/LDtkUnity/blob/master/DOCUMENTATION.md#entity-asset)
-- [Tileset Assets](https://github.com/Cammin/LDtkUnity/blob/master/DOCUMENTATION.md#tileset-asset)
-- [Tilemap Grid Prefab](https://github.com/Cammin/LDtkUnity/blob/master/DOCUMENTATION.md#tilemap-grid-prefab)
+- [[IntGridValue Asset]]
+- [[Entity Asset]]
+- [[Tileset Asset]]
+- [[Tilemap Grid Prefab]]
 
 Create from the Asset Menu:  
 `Create > LDtk > LDtk Project`.  
