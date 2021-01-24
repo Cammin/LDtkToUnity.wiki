@@ -3,4 +3,4 @@
 | `AutoSourceLayerDefinition` | [[LayerDefinition]] | Reference of the IntGrid Layer defintion using this auto tile layer(?, TBD)
 | `AutoTilesetDefinition` | [[TilesetDefinition]] | Reference of the Tileset definition being used by this auto-layer rules
 | `TileLayerDefinition` | [[TilesetDefinition]] | Reference of the Tileset definition being used by this tile layer
-| `IsIntGridLayer` | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer definition is an IntGrid Layer.
+| `IsIntGridLayer` | [bool](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/bool) | Returns true if this layer definition is an int grid layer
