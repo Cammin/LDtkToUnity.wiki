@@ -1,5 +1,5 @@
 # Install
-- [Install the OpenUPM-CLI](https://openupm.com/docs/getting-started.html#installing-openupm-cli) if you haven't before.
+- [Install the OpenUPM-CLI](https://openupm.com/docs/getting-started.html#installing-openupm-cli) if not installed before.
 - [Install the LDtkUnity Package](https://openupm.com/docs/getting-started.html#installing-a-upm-package) by typing this into the command line while the directory is scoped on the root of the Unity project:  
 ```
 openupm add com.cammin.ldtkunity
@@ -9,4 +9,4 @@ Note: *Newtonsoft.Json for Unity* is also installed with this single command; no
 
 #### If you would prefer to install with a `.unitypackage`
 - [Install *Newtonsoft.Json for Unity*'s `.unitypackage`](https://openupm.com/packages/jillejr.newtonsoft.json-for-unity/).  
-- [Install *LDtk Unity*'s `.unitypackage`](https://openupm.com/packages/com.cammin.ldtkunity/).
+- [Install *LDtk for Unity*'s `.unitypackage`](https://openupm.com/packages/com.cammin.ldtkunity/).

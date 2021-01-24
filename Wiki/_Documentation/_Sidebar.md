@@ -1,4 +1,6 @@
-﻿## Documentation
+﻿####[[Home]]
+
+## Documentation
 
 - [[Premise]]
 - [[Level Builder Controller]]

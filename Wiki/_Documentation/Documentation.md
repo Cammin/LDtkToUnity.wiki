@@ -6,21 +6,5 @@ Post issues if you find any bugs or want to suggest features or ideas that offer
  
 If you get lost, all MonoBehaviours and ScriptableObjects in this package have help references available to quickly refer back to topics in this guide.  
 ![Asset Reference](https://github.com/Cammin/LDtkUnity/blob/master/DocImages~/HelpUrl.png)
- 
-## Table of Contents
- - [[Premise]]
- - [[Level Builder Controller]]
-   - [[The Project]]
-   - [[Level Identifier Asset]]
-   - [[Project Assets]]
-      - [[IntGridValue Asset]]
-      - [[Entity Asset]]
-      - [[Tileset Asset]]
-      - [[Tilemap Grid Prefab]]
- - [[Entity Field Injection]]
-   - [[LDtkField` Attribute]]
-   - [[ILDtkFieldInjectedEvent` Interface]]
-   - [[ILDtkSettableSortingOrder Interface]]
-   - [[ILDtkSettableOpacity Interface]]
- - [[LDtkLevelBuilder.OnLevelBuilt]]
- - [[LDtk Data Properties]]
+
+Navigate using the sidebar to the right ➡️

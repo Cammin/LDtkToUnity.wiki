@@ -1,4 +1,6 @@
-﻿## Install & Update
+﻿####[[Home]]
+
+## Install & Update
 
 - [[Install]]
 - [[Update]]
