@@ -1,3 +1,5 @@
+### NOTE: This particular article is outdated. Information is inaccurate.
+
 ## Tileset Asset
 You can assign a sprite into this asset, which is the same image file also referenced in the LDtk editor.
 Ensure to name the asset the same name as the Tileset's identifier from within the LDtk editor.  
