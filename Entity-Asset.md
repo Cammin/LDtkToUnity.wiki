@@ -1,3 +1,5 @@
+### NOTE: This Particular article is outdated. Information is inaccurate.
+
 ## Entity Asset
 
 Entity assets store a GameObject prefab. The entities are instantiated in a position based on a pivot point. Their
