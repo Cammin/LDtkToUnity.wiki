@@ -1,3 +1,5 @@
+NOTE: This Particular article is outdated. Information is inaccurate.
+
 ## IntGridValue Asset
 The IntGridValue asset is used to define what sort of collider an IntGrid value is. (Block, Slope, etc.)  
 It stores a sprite, which is purely used for getting the sprite's physics shape to apply for this tile.  
