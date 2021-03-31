@@ -24,7 +24,7 @@ Alternatively, you can pass a string argument into the attribute to individualiz
 | File Path  | string      |
    
 ### Note:
-- **The C# fields must be public.** However, they can be hidden from the inspector by using `[HideInInspector]` or `[NonSerialized]`.  
+- **The C# fields must be public.** However, they can be hidden from the inspector by using `[HideInInspector]`.  
 
 - C# fields with the `[LDtkField]` attribute are non-editable in the inspector while not in play mode. This is to communicate that the values would be injected.
 
